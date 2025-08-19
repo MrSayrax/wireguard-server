@@ -16,7 +16,7 @@ services:
       - INIT_IPV6_CIDR=${INIT_IPV6_CIDR}
     ports:
       - "${INIT_PORT}:${INIT_PORT}/udp"   # WireGuard UDP
-      - "${PORT}:51821/tcp"               # Web UI TCP
+      - "${PORT}:{PORT}/tcp"               # Web UI TCP
     volumes:
       - ./config:/etc/wireguard
     cap_add:
